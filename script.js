@@ -1,23 +1,23 @@
-const hours = 0;
-const minutes = 25;
-const seconds = 0;
-const distance_km = 5;
+// Function calculates the sum of the whole time in seconds
 
-let time_sum_sec = hours*3600 + minutes*60 + seconds;
 
-let pace_sec = time_sum_sec/distance_km;
+function pace (hours, minutes, seconds,distance_km) 
+{
+if (distance_km <= 0) {
+  return "Bitte Distanz eingeben"
+}
 
-let pace_min = Math.floor(pace_sec/60);
+const time_sum =  hours*3600 + minutes*60 + seconds;
+const pace_sec = Math.round(time_sum/distance_km);
+const pace_min = Math.floor(pace_sec/60);
 let pace_remainder = pace_sec%60;
-
-
 if  (pace_remainder < 10){
-  pace_remainder="0"+pace_remainder 
+   pace_remainder = "0" + pace_remainder 
+
 }
-else {
-  pace_remainder
+return `Deine Pace ist: ${pace_min}:${pace_remainder}/km`;
+  
 }
 
-console.log(time_sum_sec)
-console.log("Deine Pace: ",pace_min, pace_remainder)
-
+console.log(pace(0,50,0,10))
+console.log(pace(0,50,0,0))
