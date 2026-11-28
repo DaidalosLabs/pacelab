@@ -18,6 +18,10 @@ function pace(hours, minutes, seconds, distance_km) {
   if (hours < 0 || minutes < 0 || seconds < 0) {
     return "-:--/km";
   }
+  if (hours + minutes + seconds === 0) {
+    return "-:--/km";
+  }
+
   const time_sum = hours * 3600 + minutes * 60 + seconds;
   const pace_sec = Math.round(time_sum / distance_km);
   const pace_min = Math.floor(pace_sec / 60);
