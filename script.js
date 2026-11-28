@@ -42,13 +42,28 @@ function update() {
 //function radio writing in distance field
 function readevent(event) {
   getDistance.value = event.target.value;
+
   update();
   // console.log(event.target.value);
 }
+
+function upadteradios() {
+  const container = document.querySelectorAll("input[name='distanz-input']");
+  container.forEach((radio) => {
+    if (radio.value === getDistance.value) {
+      radio.checked = true;
+    } else {
+      radio.checked = false;
+    }
+  });
+}
+
+//event listener distance radio
 getDistance_radio_5k.addEventListener("click", readevent);
 getDistance_radio_10k.addEventListener("click", readevent);
 getDistance_radio_half.addEventListener("click", readevent);
 getDistance_radio_marathon.addEventListener("click", readevent);
+getDistance.addEventListener("input", upadteradios);
 
 //event listener of the inputs
 
