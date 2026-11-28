@@ -13,7 +13,10 @@ const paceOutput = document.getElementById("pace-output");
 
 function pace(hours, minutes, seconds, distance_km) {
   if (distance_km <= 0) {
-    return "Bitte Distanz eingeben";
+    return "-:--/km";
+  }
+  if (hours < 0 || minutes < 0 || seconds < 0) {
+    return "-:--/km";
   }
   const time_sum = hours * 3600 + minutes * 60 + seconds;
   const pace_sec = Math.round(time_sum / distance_km);
@@ -42,11 +45,9 @@ function update() {
 //function radio writing in distance field
 function readevent(event) {
   getDistance.value = event.target.value;
-
   update();
-  // console.log(event.target.value);
 }
-
+//function updating radios based on getDistance input
 function upadteradios() {
   const container = document.querySelectorAll("input[name='distanz-input']");
   container.forEach((radio) => {
