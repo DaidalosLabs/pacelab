@@ -1,19 +1,15 @@
-const getHours = +document.getElementById("zeit-stunde").value;
-const getMinutes = +document.getElementById("zeit-minute").value;
-const getSeconds = +document.getElementById("zeit-sekunde").value;
-const getDistance = +document.getElementById("distanz").value;
-/*
-getHours.addEventListener ("input", () => {
- getHours.innerText = ${getHours.value}
-});
-*/
+//const values
+const getHours = document.getElementById("zeit-stunde");
+const getMinutes = document.getElementById("zeit-minute");
+const getSeconds = document.getElementById("zeit-sekunde");
+const getDistance = document.getElementById("distanz");
+const paceOutput = document.getElementById("pace-output");
 
-
-
-// Function calculates the sum of the whole time in seconds
+//function to calculate pace
 
 function pace (hours, minutes, seconds,distance_km) 
 {
+
 if (distance_km <= 0) {
   return "Bitte Distanz eingeben"
 }
@@ -26,16 +22,36 @@ const pace_sec =
 const pace_min = 
     Math.floor(pace_sec/60);
 let pace_remainder = pace_sec%60;
-if  (pace_remainder < 10){
-   pace_remainder = "0" + pace_remainder 
+if  (pace_remainder < 10)
+  {
+   pace_remainder = "0" + pace_remainder
+  }
+return `${pace_min}:${pace_remainder}/km`
 
+  }
+//update function for event listener
+
+function update () {
+  const setHours = +getHours.value
+  const setMinutes = +getMinutes.value
+  const setSeconds = +getSeconds.value
+  const setDistance = +getDistance.value
+return paceOutput.textContent = pace(setHours, setMinutes, setSeconds, setDistance)
 }
-return `Deine Pace ist: ${pace_min}:${pace_remainder}/km`;
-  
-}
+
+//event listener of the inputs
+
+getHours.addEventListener("input", update)
+getMinutes.addEventListener("input", update)
+getSeconds.addEventListener("input", update)
+getDistance.addEventListener("input", update)
+
+update ();
+
+/*
 const paceOutput = document.getElementById("pace-output");
 paceOutput.textContent = pace(getHours,getMinutes,getSeconds,getDistance);
-
+*/
 
 
 

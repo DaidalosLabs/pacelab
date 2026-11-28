@@ -1,16 +1,17 @@
-# Lernprojekt: Pace-Rechner (Woche 1)
+# Lernprojekt: Pace-Rechner & Trainings-Log (Woche 2)
 
 ## Über mich
 - Ich beherrsche die Grundlagen von HTML und CSS. JavaScript, React und Git lerne ich gerade neu.
 - Mein Ziel: in ca. 8 Wochen meine erste eigene Shopify-App bauen (Retourenanalyse).
 
 ## Wo ich gerade stehe
-- Lernplan-Woche: 1 von 8
-- Themen diese Woche: Variablen, Datentypen, Bedingungen, Schleifen, Funktionen
-- Mini-Projekt: Pace-Rechner im Browser (Distanz + Zeit eingeben, Pace in min/km ausgeben)
-- Setup diese Woche: VS Code, Node.js, Git, GitHub-Account, erste Schritte im Terminal (PowerShell unter Windows)
-- Meine Lernquellen: javascript.info (Teil 1, Kapitel 2) und MDN. Verweise gern auf passende Kapitel dort.
-- Nächste Woche: Arrays, Objekte, map/filter/reduce, DOM und Events (Trainings-Log). Greif dem nicht vor.
+- Lernplan-Woche: 2 von 8
+- Themen diese Woche: Arrays, Objekte, map/filter/reduce, DOM und Events
+- Mini-Projekt: Trainings-Log
+- Offen aus Woche 1: Der Pace-Rechner rechnet bisher nur einmal beim Laden der Seite. Mit Events soll er live auf Eingaben reagieren.
+- Schon gelernt (Woche 1): Variablen, Datentypen, Bedingungen, Schleifen, Funktionen; Setup mit VS Code, Node.js, Git, GitHub und Terminal (PowerShell unter Windows)
+- Meine Lernquellen: javascript.info (Teil 1, Kapitel 2 und Teil 2 für DOM und Events) und MDN. Verweise gern auf passende Kapitel dort.
+- Nächste Woche: Git vertiefen (weitere Themen folgen). Greif dem nicht vor.
 
 ## Wie du mir helfen sollst
 - Antworte auf Deutsch. Fachbegriffe auf Englisch lassen und beim ersten Mal kurz erklären.
